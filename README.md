@@ -8,7 +8,8 @@ The architecture focuses on developer experience, reliable automation, security 
 
 ## Architecture Diagram
 
-![Developer Self-Service Architecture](./architecture.png)
+![Developer Self-Service Architecture](<img width="1280" height="655" alt="PHOTO-2026-12-01-11-38-12" src="https://github.com/user-attachments/assets/c29de2d3-2625-48ee-b33c-a74e6bf1e7c2" />
+)
 
 ## 1. Developer Self-Service
 
